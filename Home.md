@@ -1,4 +1,4 @@
-Welcome to the GPU-Viewer wiki!
+![](https://ibb.co/hE9QTk)Welcome to the GPU-Viewer wiki!
 
 A front-end to glxinfo and vulkaninfo 
 
