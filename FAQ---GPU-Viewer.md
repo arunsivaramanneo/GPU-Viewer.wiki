@@ -17,11 +17,11 @@
 
 **Arun** - The Application look and feel depends on the Theme you are using. As an Example in the Screenshot in this site I used Mint-Y theme (control center). The Layout changes for different Themes. Its up to the user which theme they like to use on the application, And also do note that the application may not render well in all the themes. 
 
-**5. OpenGL Tab does not display the SPIRV details for OpenGL 4.6 driver?
+**5. OpenGL Tab does not display the SPIRV details for OpenGL 4.6 driver?**
 
 **Arun** - Currently the glxinfo does not support this feature hence the details are not displayed in front-end, This feature is planned and will be implemented post updates to the glxinfo.
 
-**6. Is there a PPA to install this Application ?
+**6. Is there a PPA to install this Application ?**
 
 **Arun** - Right now, no - Will plan if required.
 
