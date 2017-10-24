@@ -4,7 +4,7 @@ A front-end to glxinfo and vulkaninfo
 
 OpenGL TAB
 
-![gpu viewer v1 1_002](https://user-images.githubusercontent.com/30646692/31717364-3ce9ff7c-b429-11e7-911c-10659a2622d5.png)
+![gpu viewer v1 1_002](https://user-images.githubusercontent.com/30646692/31923682-a1db1c44-b899-11e7-81c0-9f4adfcce5ee.png)
 
 Show OpenGL Limits Button Window
 
