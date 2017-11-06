@@ -11,7 +11,7 @@
 
 **3. Unable to see OpenGL ES information or OpenGL ES Radio Button ?**
 
-**Arun** - Devices which doesn't support OpenGL ES will not have the OpenGL ES or the OpenGL ES Button displayed in the front-end. This normally doesn't happen, Older device like Intel 4th, 5th Gen doesn't support OpenGL ES and also if you are running Bumblebee (primusrun GPUViewer), then too OpenGL ES information will not be displayed.
+**Arun** - Devices which doesn't support OpenGL ES will not have the OpenGL ES or the OpenGL ES Button displayed in the front-end. This normally doesn't happen, Older device like Intel 4th, 5th Gen doesn't support OpenGL ES and also if you are running Bumblebee (primusrun GPUViewer), then too OpenGL ES information will not be displayed. Also, Please make sure you are using the latest updated GPU drivers.
 
 **4. The Application displayed for me is not as displayed in the images here in READ ME?**
 
@@ -19,7 +19,7 @@
 
 **5. OpenGL Tab does not display the SPIRV details for OpenGL 4.6 driver?**
 
-**Arun** - Currently the glxinfo does not support this feature hence the details are not displayed in front-end, This feature is planned and will be implemented post updates to the glxinfo.
+**Arun** - Currently the glxinfo does not support this feature hence the details are not displayed in front-end, This feature is planned and will be implemented post updates to the glxinfo. Ensure you have the latest updated graphics drivers for your device.
 
 **6. Is there a PPA to install this Application ?**
 
