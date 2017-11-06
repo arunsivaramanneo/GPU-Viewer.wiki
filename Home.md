@@ -23,6 +23,10 @@ Vulkan Instance & Layers Tab
 
 ![gpu viewer v1 1_009](https://user-images.githubusercontent.com/30646692/31833793-4223ee64-b5e9-11e7-8658-1e27e71eaa25.png)
 
+About Tab
+
+![screenshot from 2017-11-06 12-02-23](https://user-images.githubusercontent.com/30646692/32428178-84a9af22-c2ea-11e7-8190-9c50f241ba14.png)
+
 Application running on Solus
 
 ![screenshot from 2017-10-25 19-05-07](https://user-images.githubusercontent.com/30646692/32001580-cb2adb2e-b9b7-11e7-9ae7-646c1d3b4b67.png)
