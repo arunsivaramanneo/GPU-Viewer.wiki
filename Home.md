@@ -25,7 +25,7 @@ Vulkan Instance & Layers Tab
 
 About Tab
 
-![screenshot from 2017-11-06 12-02-23](https://user-images.githubusercontent.com/30646692/32428178-84a9af22-c2ea-11e7-8190-9c50f241ba14.png)
+![screenshot from 2017-11-06 14-14-48](https://user-images.githubusercontent.com/30646692/32432272-e99646a4-c2fc-11e7-91ae-3845f87a8214.png)
 
 Application running on Solus
 
