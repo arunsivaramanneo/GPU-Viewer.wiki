@@ -7,7 +7,7 @@
 
 **2. Unable to launch the application ?**
 
-**Arun** - First try to run the application from the GPUViewer executable in the GPU Viewer master folder if it does not launch, go to Files folder, Open terminal and Type/execute python3 GPUViewer.py . If you are still not able to see the application, check pygobject is installed in python or install it using the pip command sudo pip install pygobject.
+**Arun** - First try to run the application from the GPUViewer executable in the GPU Viewer master folder if it does not launch, go to Files folder, Open terminal and Type/execute python3 GPUViewer.py . If you are still not able to see the application, check pygobject is installed in python or install it using the pip command sudo pip install pygobject. Arch users please see https://github.com/arunsivaramanneo/GPU-Viewer/issues/10
 
 **3. Unable to see OpenGL ES information or OpenGL ES Radio Button ?**
 
@@ -21,9 +21,10 @@
 
 **Arun** - Currently the glxinfo does not support this feature hence the details are not displayed in front-end, This feature is planned and will be implemented post updates to the glxinfo. Ensure you have the latest updated graphics drivers for your device.
 
-**6. Is there a PPA to install this Application ?**
+**6. Is there a Package to install this Application ?**
 
-**Arun** - There is no PPA available for Solus and Ubuntu Users yet
+**Arun** - Debian based distro users should be able to install the application by just running the .deb file https://github.com/arunsivaramanneo/GPU-Viewer/blob/master/gpu-viewer-stable-1.1.deb
+
 Arch linux users can grab the application at https://aur.archlinux.org/packages/gpu-viewer/
 
 
