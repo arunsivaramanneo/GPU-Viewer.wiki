@@ -23,7 +23,9 @@
 
 **6. Is there a PPA to install this Application ?**
 
-**Arun** - Right now, no - Will plan if required.
+**Arun** - There is no PPA available for Solus and Ubuntu Users yet
+Arch linux users can grab the application at https://aur.archlinux.org/packages/gpu-viewer/
+
 
 
 
