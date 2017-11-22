@@ -23,7 +23,7 @@
 
 **6. Is there a Package to install this Application ?**
 
-**Arun** - Debian based distro users should be able to install the application by just running the .deb file https://github.com/arunsivaramanneo/GPU-Viewer/blob/master/gpu-viewer-stable-1.1.deb
+**Arun** - Debian based distro users should be able to install the application by just running the .deb file https://github.com/arunsivaramanneo/GPU-Viewer/blob/master/gpu-viewer-stable-1.1b.deb
 
 Arch linux users can grab the application at https://aur.archlinux.org/packages/gpu-viewer/
 
