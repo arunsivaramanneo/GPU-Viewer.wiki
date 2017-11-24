@@ -17,7 +17,7 @@ Show GLX Frame Buffer Configuration Button Window
 
 Vulkan Formats Tab 
 
-![gpu viewer v1 1_004](https://user-images.githubusercontent.com/30646692/31717602-469b1b2c-b42a-11e7-94c0-1de3f0ca40ea.png)
+![screenshot from 2017-11-21 20-13-38](https://user-images.githubusercontent.com/30646692/33107581-e545ce22-cf5d-11e7-945b-1e4a11a09b16.png)
 
 Vulkan Instance & Layers Tab
 
