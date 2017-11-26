@@ -16,6 +16,7 @@
 **4. The Application displayed for me is not as displayed in the images here in READ ME?**
 
 **Arun** - The Application look and feel depends on the Theme you are using. As an Example, for the Screenshot in this site I used Mint-Y theme (control center). The Layout changes for different Themes. Its up to the user which theme they like to use on the application, And also do note that the application may not render well in all the themes. 
+Recommended theme is Adapta which i have tested in both Gtk 3.22 and Gtk3.18 OS
 
 **5. OpenGL Tab does not display the SPIRV details for OpenGL 4.6 driver?**
 
