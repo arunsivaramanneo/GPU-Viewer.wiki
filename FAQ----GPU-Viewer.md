@@ -1,32 +1,37 @@
-**1. Unable to see the Vulkan Tab?**
+**1. What's GPU-Viewer for ?**
+
+**Arun** - This is a simple application which displays the output of glxinfo, vulkaninfo and clinfo in a presentable front-end gui. This Applications helps to view all the required OpenGL, OpenGL ES, Vulkan and OpenCL information at one Place. I haven't modified any data other than where i took the data and formatted and displayed to the users, All the details that are displayed are the output of glxinfo, vulkaninfo and clinfo
+
+
+**2. Unable to see the Vulkan Tab?**
 
 **Arun** - There might be two reasons Vulkan Tab is not displaying
 
 * First Check whether your GPU Supports Vulkan (https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) and you have installed the required Vulkan Drivers
 * Second,make sure Vulkaninfo is installed on your system if not, install it using sudo apt-get install vulkan- utils (Ubuntu)/ Yaourt extra-vulkan-utils (Arch)/sudo eopkg install vulkan (Solus)
 
-**2. Unable to launch the application ?**
+**3. Unable to launch the application ?**
 
 **Arun** - First try to run the application from the GPUViewer executable in the GPU Viewer master folder if it does not launch, go to Files folder, Open terminal and Type/execute python3 GPUViewer.py . If you are still not able to see the application, check pygobject is installed in python or install it using the pip command sudo pip install pygobject. Arch users please see https://github.com/arunsivaramanneo/GPU-Viewer/issues/10
 
-**3. Unable to see OpenGL ES information or OpenGL ES Radio Button ?**
+**4. Unable to see OpenGL ES information or OpenGL ES Radio Button ?**
 
 **Arun** - Devices which doesn't support OpenGL ES will not have the OpenGL ES or the OpenGL ES Button displayed in the front-end. This normally doesn't happen, Older device like Intel 4th, 5th Gen doesn't support OpenGL ES and also if you are running Bumblebee (primusrun GPUViewer), then too OpenGL ES information will not be displayed. Also, Please make sure you are using the latest updated GPU drivers.
 
-**4. The Application displayed for me is not as displayed in the images here in READ ME?**
+**5. The Application displayed for me is not as displayed in the images here in READ ME?**
 
 **Arun** - The Application look and feel depends on the Theme you are using. As an Example, for the Screenshot in this site I used Mint-Y theme (control center). The Layout changes for different Themes. Its up to the user which theme they like to use on the application, And also do note that the application may not render well in all the themes. 
-Recommended theme is Adapta which i have tested in both Gtk 3.22 and Gtk3.18 OS
+Recommended themes are Flat-Plat(materia), Adapta, Numix, Paper which i have tested in both Gtk 3.22 and Gtk3.18 OS
 
-**5. OpenGL Tab does not display the SPIRV details for OpenGL 4.6 driver?**
+**6. OpenGL Tab does not display the SPIRV details for OpenGL 4.6 driver?**
 
 **Arun** - Currently the glxinfo does not support this feature hence the details are not displayed in front-end, This feature is planned and will be implemented post updates to the glxinfo. Ensure you have the latest updated graphics drivers for your device.
 
-**6. Is there a Package to install this Application ?**
+**7. Is there a Package to install this Application ?**
 
-**Arun** - Debian based distro users should be able to install the application by just running the .deb file https://github.com/arunsivaramanneo/GPU-Viewer/blob/master/gpu-viewer-stable-1.1b.deb
+**Arun** - Debian based distro users should be able to install the application by just running the .deb file https://github.com/arunsivaramanneo/GPU-Viewer/blob/master/gpu-viewer-stable-1.2.deb
 
-Arch linux users can grab the application at https://aur.archlinux.org/packages/gpu-viewer/
+Arch linux users can grab the application at https://aur.archlinux.org/packages/gpu-viewer/.
 
 
 
