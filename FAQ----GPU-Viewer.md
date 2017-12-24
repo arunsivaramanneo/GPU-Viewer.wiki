@@ -33,7 +33,7 @@ Recommended themes are Flat-Plat(materia), Adapta, Numix, Paper which i have tes
 
 Arch linux users can grab the application at https://aur.archlinux.org/packages/gpu-viewer/ or use command yaourt -S gpu-viewer
 
-**8. Not able to view the OpenCL Tab ? **
+**8. Not able to view the OpenCL Tab ?**
 
 **Arun** - For OpenCL Tab to be displayed users need to install clinfo package along with the respective OpenCL driver for your GPU. For Arch users when running the command yaourt -s gpu-viewer will ensure this package is installed.
 
