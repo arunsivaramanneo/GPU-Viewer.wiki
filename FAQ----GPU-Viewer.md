@@ -37,7 +37,7 @@ Recommended themes are Flat-Plat(materia), Adapta, Numix, Paper which i have tes
 * sudo apt-get update
 * sudo apt-get install gpu-viewer
 
-Arch linux users can grab the application at https://aur.archlinux.org/packages/gpu-viewer/ or use command yaourt -S gpu-viewer
+Arch linux users can grab the application at https://aur.archlinux.org/packages/gpu-viewer/ or use command **yaourt -S gpu-viewer**
 
 **8. Not able to view the OpenCL Tab ?**
 
