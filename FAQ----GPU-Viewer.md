@@ -31,6 +31,12 @@ Recommended themes are Flat-Plat(materia), Adapta, Numix, Paper which i have tes
 
 **Arun** - Debian based distro users should be able to install the application by just running the .deb file https://github.com/arunsivaramanneo/GPU-Viewer/blob/master/gpu-viewer-stable-1.3.deb
 
+**Ubuntu 18.04 (Bionic)/Ubuntu 17.10 (Artful)/Ubuntu 16.04 (Xenial)/Linux Mint 18.x** users should be able to install this application using the below PPA
+
+* sudo add-apt-repository ppa:arunsivaraman/gpuviewer
+* sudo apt-get update
+* sudo apt-get install gpu-viewer
+
 Arch linux users can grab the application at https://aur.archlinux.org/packages/gpu-viewer/ or use command yaourt -S gpu-viewer
 
 **8. Not able to view the OpenCL Tab ?**
